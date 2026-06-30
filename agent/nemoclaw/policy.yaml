@@ -1,0 +1,49 @@
+# ARGUS Egress Policy — NemoClaw-pattern whitelist
+# Production: enforced by NemoClaw OpenShell (Landlock LSM + seccomp BPF)
+# Hackathon: enforced by egress_proxy.py (same logic, Python implementation)
+
+allow:
+  - host: api.stripe.com
+    purpose: Treasury + Issuing API calls
+  - host: openrouter.ai
+    purpose: LLM inference
+  - host: "*.stripe.com"
+    purpose: Stripe webhooks and dashboard
+
+deny_default: true  # block everything not explicitly allowed
+
+# Whitelisted vendor bank accounts (by sort code + account)
+vendors:
+  - sort_code: "12-34-56"
+    account: "12345678"
+    name: "Manchet Studio Ltd"
+  - sort_code: "12-34-57"
+    account: "23456789"
+    name: "Northfield Supplies Ltd"
+  - sort_code: "12-34-58"
+    account: "34567890"
+    name: "Bristol Printworks Co"
+  - sort_code: "12-34-59"
+    account: "45678901"
+    name: "Thames Digital Ltd"
+  - sort_code: "12-34-60"
+    account: "56789012"
+    name: "Midlands Packaging"
+  - sort_code: "12-34-61"
+    account: "67890123"
+    name: "Orwell Analytics"
+  - sort_code: "12-34-62"
+    account: "78901234"
+    name: "Cairn Facilities Ltd"
+  - sort_code: "12-34-63"
+    account: "89012345"
+    name: "Brighton Cloud LLP"
+  - sort_code: "12-34-64"
+    account: "90123456"
+    name: "Peak Distribution"
+  - sort_code: "12-34-65"
+    account: "01234567"
+    name: "Solent Marine LLP"
+  - sort_code: "12-34-66"
+    account: "12345679"
+    name: "Forth Bridge Eng"

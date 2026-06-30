@@ -1,0 +1,68 @@
+[
+  {
+    "sort_code": "12-34-56",
+    "account": "12345678",
+    "vendor_name": "Manchet Studio Ltd",
+    "vendor_id": "V001"
+  },
+  {
+    "sort_code": "12-34-57",
+    "account": "23456789",
+    "vendor_name": "Northfield Supplies Ltd",
+    "vendor_id": "V002"
+  },
+  {
+    "sort_code": "12-34-58",
+    "account": "34567890",
+    "vendor_name": "Bristol Printworks Co",
+    "vendor_id": "V003"
+  },
+  {
+    "sort_code": "12-34-59",
+    "account": "45678901",
+    "vendor_name": "Thames Digital Ltd",
+    "vendor_id": "V004"
+  },
+  {
+    "sort_code": "12-34-60",
+    "account": "56789012",
+    "vendor_name": "Midlands Packaging",
+    "vendor_id": "V005"
+  },
+  {
+    "sort_code": "12-34-61",
+    "account": "67890123",
+    "vendor_name": "Orwell Analytics",
+    "vendor_id": "V006"
+  },
+  {
+    "sort_code": "12-34-62",
+    "account": "78901234",
+    "vendor_name": "Cairn Facilities Ltd",
+    "vendor_id": "V007"
+  },
+  {
+    "sort_code": "12-34-63",
+    "account": "89012345",
+    "vendor_name": "Brighton Cloud LLP",
+    "vendor_id": "V008"
+  },
+  {
+    "sort_code": "12-34-64",
+    "account": "90123456",
+    "vendor_name": "Peak Distribution",
+    "vendor_id": "V010"
+  },
+  {
+    "sort_code": "12-34-65",
+    "account": "01234567",
+    "vendor_name": "Solent Marine LLP",
+    "vendor_id": "V011"
+  },
+  {
+    "sort_code": "12-34-66",
+    "account": "12345679",
+    "vendor_name": "Forth Bridge Eng",
+    "vendor_id": "V012"
+  }
+]

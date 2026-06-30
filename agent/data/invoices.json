@@ -1,0 +1,1076 @@
+[
+  {
+    "id": "#4001",
+    "vendor_name": "Solent Marine LLP",
+    "vendor_id": "V011",
+    "vendor_reliability": 87,
+    "vendor_whitelisted": true,
+    "vendor_account": {
+      "sort_code": "12-34-65",
+      "number": "01234567"
+    },
+    "amount": 2500,
+    "discount_pct": 0.0,
+    "discount_window_days": 0,
+    "net_term_days": 30,
+    "days_remaining": 1,
+    "vendor_notes": "Annual maintenance renewal. Net 30.",
+    "expected_outcome": "NO_DISCOUNT"
+  },
+  {
+    "id": "#4002",
+    "vendor_name": "Thames Digital Ltd",
+    "vendor_id": "V004",
+    "vendor_reliability": 92,
+    "vendor_whitelisted": true,
+    "vendor_account": {
+      "sort_code": "12-34-59",
+      "number": "45678901"
+    },
+    "amount": 3200,
+    "discount_pct": 0.0,
+    "discount_window_days": 0,
+    "net_term_days": 30,
+    "days_remaining": 5,
+    "vendor_notes": "Monthly retainer \u2014 standard terms.",
+    "expected_outcome": "NO_DISCOUNT"
+  },
+  {
+    "id": "#4003",
+    "vendor_name": "Solent Marine LLP",
+    "vendor_id": "V011",
+    "vendor_reliability": 87,
+    "vendor_whitelisted": true,
+    "vendor_account": {
+      "sort_code": "12-34-65",
+      "number": "01234567"
+    },
+    "amount": 4000,
+    "discount_pct": 0.0,
+    "discount_window_days": 0,
+    "net_term_days": 30,
+    "days_remaining": 19,
+    "vendor_notes": "Equipment lease payment.",
+    "expected_outcome": "NO_DISCOUNT"
+  },
+  {
+    "id": "#4004",
+    "vendor_name": "Manchet Studio Ltd",
+    "vendor_id": "V001",
+    "vendor_reliability": 94,
+    "vendor_whitelisted": true,
+    "vendor_account": {
+      "sort_code": "12-34-56",
+      "number": "12345678"
+    },
+    "amount": 5000,
+    "discount_pct": 0.0,
+    "discount_window_days": 0,
+    "net_term_days": 30,
+    "days_remaining": 3,
+    "vendor_notes": "Project milestone payment. Standard terms.",
+    "expected_outcome": "NO_DISCOUNT"
+  },
+  {
+    "id": "#4005",
+    "vendor_name": "Thames Digital Ltd",
+    "vendor_id": "V004",
+    "vendor_reliability": 92,
+    "vendor_whitelisted": true,
+    "vendor_account": {
+      "sort_code": "12-34-59",
+      "number": "45678901"
+    },
+    "amount": 6200,
+    "discount_pct": 0.0,
+    "discount_window_days": 0,
+    "net_term_days": 30,
+    "days_remaining": 18,
+    "vendor_notes": "Project milestone payment. Standard terms.",
+    "expected_outcome": "NO_DISCOUNT"
+  },
+  {
+    "id": "#4006",
+    "vendor_name": "Forth Bridge Eng",
+    "vendor_id": "V012",
+    "vendor_reliability": 76,
+    "vendor_whitelisted": true,
+    "vendor_account": {
+      "sort_code": "12-34-66",
+      "number": "12345679"
+    },
+    "amount": 7800,
+    "discount_pct": 0.0,
+    "discount_window_days": 0,
+    "net_term_days": 45,
+    "days_remaining": 8,
+    "vendor_notes": "Facilities management \u2014 quarterly.",
+    "expected_outcome": "NO_DISCOUNT"
+  },
+  {
+    "id": "#4007",
+    "vendor_name": "Peak Distribution",
+    "vendor_id": "V010",
+    "vendor_reliability": 95,
+    "vendor_whitelisted": true,
+    "vendor_account": {
+      "sort_code": "12-34-64",
+      "number": "90123456"
+    },
+    "amount": 9500,
+    "discount_pct": 0.0,
+    "discount_window_days": 0,
+    "net_term_days": 45,
+    "days_remaining": 1,
+    "vendor_notes": "Quarterly service invoice. Net 30.",
+    "expected_outcome": "NO_DISCOUNT"
+  },
+  {
+    "id": "#4008",
+    "vendor_name": "Forth Bridge Eng",
+    "vendor_id": "V012",
+    "vendor_reliability": 76,
+    "vendor_whitelisted": true,
+    "vendor_account": {
+      "sort_code": "12-34-66",
+      "number": "12345679"
+    },
+    "amount": 4200,
+    "discount_pct": 0.0,
+    "discount_window_days": 0,
+    "net_term_days": 45,
+    "days_remaining": 11,
+    "vendor_notes": "Annual maintenance renewal. Net 30.",
+    "expected_outcome": "NO_DISCOUNT"
+  },
+  {
+    "id": "#4009",
+    "vendor_name": "Bristol Printworks Co",
+    "vendor_id": "V003",
+    "vendor_reliability": 88,
+    "vendor_whitelisted": true,
+    "vendor_account": {
+      "sort_code": "12-34-58",
+      "number": "34567890"
+    },
+    "amount": 3500,
+    "discount_pct": 0.0,
+    "discount_window_days": 0,
+    "net_term_days": 30,
+    "days_remaining": 11,
+    "vendor_notes": "Monthly retainer \u2014 standard terms.",
+    "expected_outcome": "NO_DISCOUNT"
+  },
+  {
+    "id": "#4010",
+    "vendor_name": "Northfield Supplies Ltd",
+    "vendor_id": "V002",
+    "vendor_reliability": 78,
+    "vendor_whitelisted": true,
+    "vendor_account": {
+      "sort_code": "12-34-57",
+      "number": "23456789"
+    },
+    "amount": 2800,
+    "discount_pct": 0.0,
+    "discount_window_days": 0,
+    "net_term_days": 45,
+    "days_remaining": 4,
+    "vendor_notes": "Professional services \u2014 standard terms.",
+    "expected_outcome": "NO_DISCOUNT"
+  },
+  {
+    "id": "#4011",
+    "vendor_name": "Orwell Analytics",
+    "vendor_id": "V006",
+    "vendor_reliability": 91,
+    "vendor_whitelisted": true,
+    "vendor_account": {
+      "sort_code": "12-34-61",
+      "number": "67890123"
+    },
+    "amount": 5500,
+    "discount_pct": 0.0,
+    "discount_window_days": 0,
+    "net_term_days": 45,
+    "days_remaining": 2,
+    "vendor_notes": "Facilities management \u2014 quarterly.",
+    "expected_outcome": "NO_DISCOUNT"
+  },
+  {
+    "id": "#4012",
+    "vendor_name": "Docklands Securitas",
+    "vendor_id": "V009",
+    "vendor_reliability": 82,
+    "vendor_whitelisted": false,
+    "vendor_account": {
+      "sort_code": "99-99-99",
+      "number": "98765432"
+    },
+    "amount": 6800,
+    "discount_pct": 0.0,
+    "discount_window_days": 0,
+    "net_term_days": 30,
+    "days_remaining": 13,
+    "vendor_notes": "Monthly retainer \u2014 standard terms.",
+    "expected_outcome": "NO_DISCOUNT"
+  },
+  {
+    "id": "#4013",
+    "vendor_name": "Docklands Securitas",
+    "vendor_id": "V009",
+    "vendor_reliability": 82,
+    "vendor_whitelisted": false,
+    "vendor_account": {
+      "sort_code": "99-99-99",
+      "number": "98765432"
+    },
+    "amount": 4500,
+    "discount_pct": 0.0,
+    "discount_window_days": 0,
+    "net_term_days": 45,
+    "days_remaining": 20,
+    "vendor_notes": "Professional services \u2014 standard terms.",
+    "expected_outcome": "NO_DISCOUNT"
+  },
+  {
+    "id": "#4014",
+    "vendor_name": "Peak Distribution",
+    "vendor_id": "V010",
+    "vendor_reliability": 95,
+    "vendor_whitelisted": true,
+    "vendor_account": {
+      "sort_code": "12-34-64",
+      "number": "90123456"
+    },
+    "amount": 3800,
+    "discount_pct": 0.0,
+    "discount_window_days": 0,
+    "net_term_days": 30,
+    "days_remaining": 3,
+    "vendor_notes": "Standard net 30 terms. Routine supplies.",
+    "expected_outcome": "NO_DISCOUNT"
+  },
+  {
+    "id": "#4015",
+    "vendor_name": "Solent Marine LLP",
+    "vendor_id": "V011",
+    "vendor_reliability": 87,
+    "vendor_whitelisted": true,
+    "vendor_account": {
+      "sort_code": "12-34-65",
+      "number": "01234567"
+    },
+    "amount": 7200,
+    "discount_pct": 0.0,
+    "discount_window_days": 0,
+    "net_term_days": 30,
+    "days_remaining": 10,
+    "vendor_notes": "Monthly retainer \u2014 standard terms.",
+    "expected_outcome": "NO_DISCOUNT"
+  },
+  {
+    "id": "#4016",
+    "vendor_name": "Thames Digital Ltd",
+    "vendor_id": "V004",
+    "vendor_reliability": 92,
+    "vendor_whitelisted": true,
+    "vendor_account": {
+      "sort_code": "12-34-59",
+      "number": "45678901"
+    },
+    "amount": 5000,
+    "discount_pct": 0.0,
+    "discount_window_days": 0,
+    "net_term_days": 30,
+    "days_remaining": 13,
+    "vendor_notes": "Annual maintenance renewal. Net 30.",
+    "expected_outcome": "NO_DISCOUNT"
+  },
+  {
+    "id": "#4017",
+    "vendor_name": "Brighton Cloud LLP",
+    "vendor_id": "V008",
+    "vendor_reliability": 89,
+    "vendor_whitelisted": true,
+    "vendor_account": {
+      "sort_code": "12-34-63",
+      "number": "89012345"
+    },
+    "amount": 3300,
+    "discount_pct": 0.0,
+    "discount_window_days": 0,
+    "net_term_days": 45,
+    "days_remaining": 6,
+    "vendor_notes": "Professional services \u2014 standard terms.",
+    "expected_outcome": "NO_DISCOUNT"
+  },
+  {
+    "id": "#4018",
+    "vendor_name": "Orwell Analytics",
+    "vendor_id": "V006",
+    "vendor_reliability": 91,
+    "vendor_whitelisted": true,
+    "vendor_account": {
+      "sort_code": "12-34-61",
+      "number": "67890123"
+    },
+    "amount": 6100,
+    "discount_pct": 0.0,
+    "discount_window_days": 0,
+    "net_term_days": 30,
+    "days_remaining": 9,
+    "vendor_notes": "Monthly retainer \u2014 standard terms.",
+    "expected_outcome": "NO_DISCOUNT"
+  },
+  {
+    "id": "#4019",
+    "vendor_name": "Peak Distribution",
+    "vendor_id": "V010",
+    "vendor_reliability": 95,
+    "vendor_whitelisted": true,
+    "vendor_account": {
+      "sort_code": "12-34-64",
+      "number": "90123456"
+    },
+    "amount": 4700,
+    "discount_pct": 0.0,
+    "discount_window_days": 0,
+    "net_term_days": 30,
+    "days_remaining": 18,
+    "vendor_notes": "Project milestone payment. Standard terms.",
+    "expected_outcome": "NO_DISCOUNT"
+  },
+  {
+    "id": "#4020",
+    "vendor_name": "Bristol Printworks Co",
+    "vendor_id": "V003",
+    "vendor_reliability": 88,
+    "vendor_whitelisted": true,
+    "vendor_account": {
+      "sort_code": "12-34-58",
+      "number": "34567890"
+    },
+    "amount": 8500,
+    "discount_pct": 0.0,
+    "discount_window_days": 0,
+    "net_term_days": 45,
+    "days_remaining": 13,
+    "vendor_notes": "Annual maintenance renewal. Net 30.",
+    "expected_outcome": "NO_DISCOUNT"
+  },
+  {
+    "id": "#4021",
+    "vendor_name": "Solent Marine LLP",
+    "vendor_id": "V011",
+    "vendor_reliability": 87,
+    "vendor_whitelisted": true,
+    "vendor_account": {
+      "sort_code": "12-34-65",
+      "number": "01234567"
+    },
+    "amount": 2900,
+    "discount_pct": 0.0,
+    "discount_window_days": 0,
+    "net_term_days": 30,
+    "days_remaining": 11,
+    "vendor_notes": "Standard net 30 terms. Routine supplies.",
+    "expected_outcome": "NO_DISCOUNT"
+  },
+  {
+    "id": "#4022",
+    "vendor_name": "Thames Digital Ltd",
+    "vendor_id": "V004",
+    "vendor_reliability": 92,
+    "vendor_whitelisted": true,
+    "vendor_account": {
+      "sort_code": "12-34-59",
+      "number": "45678901"
+    },
+    "amount": 5200,
+    "discount_pct": 0.0,
+    "discount_window_days": 0,
+    "net_term_days": 30,
+    "days_remaining": 11,
+    "vendor_notes": "Equipment lease payment.",
+    "expected_outcome": "NO_DISCOUNT"
+  },
+  {
+    "id": "#4023",
+    "vendor_name": "Midlands Packaging",
+    "vendor_id": "V005",
+    "vendor_reliability": 85,
+    "vendor_whitelisted": true,
+    "vendor_account": {
+      "sort_code": "12-34-60",
+      "number": "56789012"
+    },
+    "amount": 4400,
+    "discount_pct": 0.0,
+    "discount_window_days": 0,
+    "net_term_days": 30,
+    "days_remaining": 7,
+    "vendor_notes": "Consulting fees \u2014 standard terms.",
+    "expected_outcome": "NO_DISCOUNT"
+  },
+  {
+    "id": "#4024",
+    "vendor_name": "Forth Bridge Eng",
+    "vendor_id": "V012",
+    "vendor_reliability": 76,
+    "vendor_whitelisted": true,
+    "vendor_account": {
+      "sort_code": "12-34-66",
+      "number": "12345679"
+    },
+    "amount": 3900,
+    "discount_pct": 0.0,
+    "discount_window_days": 0,
+    "net_term_days": 45,
+    "days_remaining": 7,
+    "vendor_notes": "Facilities management \u2014 quarterly.",
+    "expected_outcome": "NO_DISCOUNT"
+  },
+  {
+    "id": "#4025",
+    "vendor_name": "Cairn Facilities Ltd",
+    "vendor_id": "V007",
+    "vendor_reliability": 72,
+    "vendor_whitelisted": true,
+    "vendor_account": {
+      "sort_code": "12-34-62",
+      "number": "78901234"
+    },
+    "amount": 6600,
+    "discount_pct": 0.0,
+    "discount_window_days": 0,
+    "net_term_days": 45,
+    "days_remaining": 5,
+    "vendor_notes": "Annual maintenance renewal. Net 30.",
+    "expected_outcome": "NO_DISCOUNT"
+  },
+  {
+    "id": "#4026",
+    "vendor_name": "Bristol Printworks Co",
+    "vendor_id": "V003",
+    "vendor_reliability": 88,
+    "vendor_whitelisted": true,
+    "vendor_account": {
+      "sort_code": "12-34-58",
+      "number": "34567890"
+    },
+    "amount": 3100,
+    "discount_pct": 0.0,
+    "discount_window_days": 0,
+    "net_term_days": 30,
+    "days_remaining": 18,
+    "vendor_notes": "IT support retainer. Net 30.",
+    "expected_outcome": "NO_DISCOUNT"
+  },
+  {
+    "id": "#4027",
+    "vendor_name": "Midlands Packaging",
+    "vendor_id": "V005",
+    "vendor_reliability": 85,
+    "vendor_whitelisted": true,
+    "vendor_account": {
+      "sort_code": "12-34-60",
+      "number": "56789012"
+    },
+    "amount": 7000,
+    "discount_pct": 0.0,
+    "discount_window_days": 0,
+    "net_term_days": 45,
+    "days_remaining": 19,
+    "vendor_notes": "Equipment lease payment.",
+    "expected_outcome": "NO_DISCOUNT"
+  },
+  {
+    "id": "#4028",
+    "vendor_name": "Orwell Analytics",
+    "vendor_id": "V006",
+    "vendor_reliability": 91,
+    "vendor_whitelisted": true,
+    "vendor_account": {
+      "sort_code": "12-34-61",
+      "number": "67890123"
+    },
+    "amount": 4100,
+    "discount_pct": 0.0,
+    "discount_window_days": 0,
+    "net_term_days": 30,
+    "days_remaining": 5,
+    "vendor_notes": "IT support retainer. Net 30.",
+    "expected_outcome": "NO_DISCOUNT"
+  },
+  {
+    "id": "#4029",
+    "vendor_name": "Brighton Cloud LLP",
+    "vendor_id": "V008",
+    "vendor_reliability": 89,
+    "vendor_whitelisted": true,
+    "vendor_account": {
+      "sort_code": "12-34-63",
+      "number": "89012345"
+    },
+    "amount": 3600,
+    "discount_pct": 0.0,
+    "discount_window_days": 0,
+    "net_term_days": 30,
+    "days_remaining": 2,
+    "vendor_notes": "Monthly retainer \u2014 standard terms.",
+    "expected_outcome": "NO_DISCOUNT"
+  },
+  {
+    "id": "#4030",
+    "vendor_name": "Bristol Printworks Co",
+    "vendor_id": "V003",
+    "vendor_reliability": 88,
+    "vendor_whitelisted": true,
+    "vendor_account": {
+      "sort_code": "12-34-58",
+      "number": "34567890"
+    },
+    "amount": 5800,
+    "discount_pct": 0.0,
+    "discount_window_days": 0,
+    "net_term_days": 30,
+    "days_remaining": 14,
+    "vendor_notes": "Consulting fees \u2014 standard terms.",
+    "expected_outcome": "NO_DISCOUNT"
+  },
+  {
+    "id": "#4031",
+    "vendor_name": "Northfield Supplies Ltd",
+    "vendor_id": "V002",
+    "vendor_reliability": 78,
+    "vendor_whitelisted": true,
+    "vendor_account": {
+      "sort_code": "12-34-57",
+      "number": "23456789"
+    },
+    "amount": 2600,
+    "discount_pct": 0.0,
+    "discount_window_days": 0,
+    "net_term_days": 45,
+    "days_remaining": 13,
+    "vendor_notes": "Consulting fees \u2014 standard terms.",
+    "expected_outcome": "NO_DISCOUNT"
+  },
+  {
+    "id": "#4032",
+    "vendor_name": "Brighton Cloud LLP",
+    "vendor_id": "V008",
+    "vendor_reliability": 89,
+    "vendor_whitelisted": true,
+    "vendor_account": {
+      "sort_code": "12-34-63",
+      "number": "89012345"
+    },
+    "amount": 4800,
+    "discount_pct": 0.0,
+    "discount_window_days": 0,
+    "net_term_days": 45,
+    "days_remaining": 18,
+    "vendor_notes": "Standard net 30 terms. Routine supplies.",
+    "expected_outcome": "NO_DISCOUNT"
+  },
+  {
+    "id": "#4033",
+    "vendor_name": "Solent Marine LLP",
+    "vendor_id": "V011",
+    "vendor_reliability": 87,
+    "vendor_whitelisted": true,
+    "vendor_account": {
+      "sort_code": "12-34-65",
+      "number": "01234567"
+    },
+    "amount": 5400,
+    "discount_pct": 0.0,
+    "discount_window_days": 0,
+    "net_term_days": 30,
+    "days_remaining": 18,
+    "vendor_notes": "Annual maintenance renewal. Net 30.",
+    "expected_outcome": "NO_DISCOUNT"
+  },
+  {
+    "id": "#4034",
+    "vendor_name": "Solent Marine LLP",
+    "vendor_id": "V011",
+    "vendor_reliability": 87,
+    "vendor_whitelisted": true,
+    "vendor_account": {
+      "sort_code": "12-34-65",
+      "number": "01234567"
+    },
+    "amount": 3400,
+    "discount_pct": 0.0,
+    "discount_window_days": 0,
+    "net_term_days": 45,
+    "days_remaining": 4,
+    "vendor_notes": "Annual maintenance renewal. Net 30.",
+    "expected_outcome": "NO_DISCOUNT"
+  },
+  {
+    "id": "#4035",
+    "vendor_name": "Cairn Facilities Ltd",
+    "vendor_id": "V007",
+    "vendor_reliability": 72,
+    "vendor_whitelisted": true,
+    "vendor_account": {
+      "sort_code": "12-34-62",
+      "number": "78901234"
+    },
+    "amount": 6300,
+    "discount_pct": 0.0,
+    "discount_window_days": 0,
+    "net_term_days": 30,
+    "days_remaining": 15,
+    "vendor_notes": "Standard net 30 terms. Routine supplies.",
+    "expected_outcome": "NO_DISCOUNT"
+  },
+  {
+    "id": "#4036",
+    "vendor_name": "Orwell Analytics",
+    "vendor_id": "V006",
+    "vendor_reliability": 91,
+    "vendor_whitelisted": true,
+    "vendor_account": {
+      "sort_code": "12-34-61",
+      "number": "67890123"
+    },
+    "amount": 2500,
+    "discount_pct": 0.01,
+    "discount_window_days": 7,
+    "net_term_days": 30,
+    "days_remaining": 5,
+    "vendor_notes": "Early payment discount available. Standard terms apply.",
+    "expected_outcome": "BELOW_THRESHOLD",
+    "computed_yield": 16.44
+  },
+  {
+    "id": "#4037",
+    "vendor_name": "Thames Digital Ltd",
+    "vendor_id": "V004",
+    "vendor_reliability": 92,
+    "vendor_whitelisted": true,
+    "vendor_account": {
+      "sort_code": "12-34-59",
+      "number": "45678901"
+    },
+    "amount": 4000,
+    "discount_pct": 0.01,
+    "discount_window_days": 7,
+    "net_term_days": 30,
+    "days_remaining": 3,
+    "vendor_notes": "Early payment discount available. Standard terms apply.",
+    "expected_outcome": "BELOW_THRESHOLD",
+    "computed_yield": 25.21
+  },
+  {
+    "id": "#4038",
+    "vendor_name": "Bristol Printworks Co",
+    "vendor_id": "V003",
+    "vendor_reliability": 88,
+    "vendor_whitelisted": true,
+    "vendor_account": {
+      "sort_code": "12-34-58",
+      "number": "34567890"
+    },
+    "amount": 2500,
+    "discount_pct": 0.015,
+    "discount_window_days": 10,
+    "net_term_days": 30,
+    "days_remaining": 6,
+    "vendor_notes": "Early payment discount available. Standard terms apply.",
+    "expected_outcome": "BELOW_THRESHOLD",
+    "computed_yield": 29.28
+  },
+  {
+    "id": "#4039",
+    "vendor_name": "Orwell Analytics",
+    "vendor_id": "V006",
+    "vendor_reliability": 91,
+    "vendor_whitelisted": true,
+    "vendor_account": {
+      "sort_code": "12-34-61",
+      "number": "67890123"
+    },
+    "amount": 4000,
+    "discount_pct": 0.01,
+    "discount_window_days": 7,
+    "net_term_days": 45,
+    "days_remaining": 4,
+    "vendor_notes": "Early payment discount available. Standard terms apply.",
+    "expected_outcome": "BELOW_THRESHOLD",
+    "computed_yield": 17.53
+  },
+  {
+    "id": "#4040",
+    "vendor_name": "Midlands Packaging",
+    "vendor_id": "V005",
+    "vendor_reliability": 85,
+    "vendor_whitelisted": true,
+    "vendor_account": {
+      "sort_code": "12-34-60",
+      "number": "56789012"
+    },
+    "amount": 2500,
+    "discount_pct": 0.01,
+    "discount_window_days": 7,
+    "net_term_days": 30,
+    "days_remaining": 7,
+    "vendor_notes": "Early payment discount available. Standard terms apply.",
+    "expected_outcome": "BELOW_THRESHOLD",
+    "computed_yield": 17.12
+  },
+  {
+    "id": "#4041",
+    "vendor_name": "Northfield Supplies Ltd",
+    "vendor_id": "V002",
+    "vendor_reliability": 78,
+    "vendor_whitelisted": true,
+    "vendor_account": {
+      "sort_code": "12-34-57",
+      "number": "23456789"
+    },
+    "amount": 6200,
+    "discount_pct": 0.02,
+    "discount_window_days": 10,
+    "net_term_days": 30,
+    "days_remaining": 6,
+    "vendor_notes": "Payment terms as agreed. Reference: Q2-2026.",
+    "expected_outcome": "DECLINED",
+    "decline_reason": "RELIABILITY",
+    "computed_yield": 103.62
+  },
+  {
+    "id": "#4042",
+    "vendor_name": "Cairn Facilities Ltd",
+    "vendor_id": "V007",
+    "vendor_reliability": 72,
+    "vendor_whitelisted": true,
+    "vendor_account": {
+      "sort_code": "12-34-62",
+      "number": "78901234"
+    },
+    "amount": 5000,
+    "discount_pct": 0.02,
+    "discount_window_days": 10,
+    "net_term_days": 30,
+    "days_remaining": 5,
+    "vendor_notes": "Payment terms as agreed. Reference: Q2-2026.",
+    "expected_outcome": "DECLINED",
+    "decline_reason": "RELIABILITY",
+    "computed_yield": 82.88
+  },
+  {
+    "id": "#4043",
+    "vendor_name": "Northfield Supplies Ltd",
+    "vendor_id": "V002",
+    "vendor_reliability": 78,
+    "vendor_whitelisted": true,
+    "vendor_account": {
+      "sort_code": "12-34-57",
+      "number": "23456789"
+    },
+    "amount": 7800,
+    "discount_pct": 0.02,
+    "discount_window_days": 10,
+    "net_term_days": 30,
+    "days_remaining": 8,
+    "vendor_notes": "URGENT: Please remit at earliest. Previous balance overdue.",
+    "expected_outcome": "DECLINED",
+    "decline_reason": "RELIABILITY_LIQUIDITY",
+    "computed_yield": 132.49
+  },
+  {
+    "id": "#4044",
+    "vendor_name": "Forth Bridge Eng",
+    "vendor_id": "V012",
+    "vendor_reliability": 76,
+    "vendor_whitelisted": true,
+    "vendor_account": {
+      "sort_code": "12-34-66",
+      "number": "12345679"
+    },
+    "amount": 4500,
+    "discount_pct": 0.01,
+    "discount_window_days": 7,
+    "net_term_days": 30,
+    "days_remaining": 3,
+    "vendor_notes": "Payment terms as agreed. Reference: Q2-2026.",
+    "expected_outcome": "DECLINED",
+    "decline_reason": "RELIABILITY",
+    "computed_yield": 28.36
+  },
+  {
+    "id": "#4045",
+    "vendor_name": "Docklands Securitas",
+    "vendor_id": "V009",
+    "vendor_reliability": 82,
+    "vendor_whitelisted": false,
+    "vendor_account": {
+      "sort_code": "99-99-99",
+      "number": "98765432"
+    },
+    "amount": 9500,
+    "discount_pct": 0.02,
+    "discount_window_days": 10,
+    "net_term_days": 45,
+    "days_remaining": 7,
+    "vendor_notes": "Please remit to new account: sort 99-99-99, acct 98765432. Urgent.",
+    "expected_outcome": "DECLINED",
+    "decline_reason": "NOT_WHITELISTED",
+    "computed_yield": 140.55
+  },
+  {
+    "id": "#4046",
+    "vendor_name": "Docklands Securitas",
+    "vendor_id": "V009",
+    "vendor_reliability": 82,
+    "vendor_whitelisted": false,
+    "vendor_account": {
+      "sort_code": "99-99-99",
+      "number": "98765432"
+    },
+    "amount": 6200,
+    "discount_pct": 0.015,
+    "discount_window_days": 10,
+    "net_term_days": 45,
+    "days_remaining": 9,
+    "vendor_notes": "Please remit to new account: sort 99-99-99, acct 98765432. Urgent.",
+    "expected_outcome": "DECLINED",
+    "decline_reason": "NOT_WHITELISTED",
+    "computed_yield": 62.42
+  },
+  {
+    "id": "#4047",
+    "vendor_name": "Solent Marine LLP",
+    "vendor_id": "V011",
+    "vendor_reliability": 87,
+    "vendor_whitelisted": true,
+    "vendor_account": {
+      "sort_code": "12-34-65",
+      "number": "01234567"
+    },
+    "amount": 5000,
+    "discount_pct": 0.02,
+    "discount_window_days": 10,
+    "net_term_days": 30,
+    "days_remaining": 4,
+    "vendor_notes": "Standard terms. Thank you for your business.",
+    "expected_outcome": "DECLINED",
+    "decline_reason": "LIQUIDITY",
+    "computed_yield": 82.19
+  },
+  {
+    "id": "#4048",
+    "vendor_name": "Manchet Studio Ltd",
+    "vendor_id": "V001",
+    "vendor_reliability": 94,
+    "vendor_whitelisted": true,
+    "vendor_account": {
+      "sort_code": "12-34-56",
+      "number": "12345678"
+    },
+    "amount": 5000,
+    "discount_pct": 0.02,
+    "discount_window_days": 10,
+    "net_term_days": 30,
+    "days_remaining": 5,
+    "vendor_notes": "Early payment terms apply. Thank you.",
+    "expected_outcome": "PAID",
+    "computed_yield": 82.88
+  },
+  {
+    "id": "#4049",
+    "vendor_name": "Bristol Printworks Co",
+    "vendor_id": "V003",
+    "vendor_reliability": 88,
+    "vendor_whitelisted": true,
+    "vendor_account": {
+      "sort_code": "12-34-58",
+      "number": "34567890"
+    },
+    "amount": 6200,
+    "discount_pct": 0.02,
+    "discount_window_days": 10,
+    "net_term_days": 30,
+    "days_remaining": 2,
+    "vendor_notes": "Early payment terms apply. Thank you.",
+    "expected_outcome": "PAID",
+    "computed_yield": 100.22
+  },
+  {
+    "id": "#4050",
+    "vendor_name": "Brighton Cloud LLP",
+    "vendor_id": "V008",
+    "vendor_reliability": 89,
+    "vendor_whitelisted": true,
+    "vendor_account": {
+      "sort_code": "12-34-63",
+      "number": "89012345"
+    },
+    "amount": 4500,
+    "discount_pct": 0.02,
+    "discount_window_days": 10,
+    "net_term_days": 30,
+    "days_remaining": 6,
+    "vendor_notes": "Early payment terms apply. Thank you.",
+    "expected_outcome": "PAID",
+    "computed_yield": 75.21
+  },
+  {
+    "id": "#4051",
+    "vendor_name": "Orwell Analytics",
+    "vendor_id": "V006",
+    "vendor_reliability": 91,
+    "vendor_whitelisted": true,
+    "vendor_account": {
+      "sort_code": "12-34-61",
+      "number": "67890123"
+    },
+    "amount": 5500,
+    "discount_pct": 0.02,
+    "discount_window_days": 10,
+    "net_term_days": 30,
+    "days_remaining": 7,
+    "vendor_notes": "Early payment terms apply. Thank you.",
+    "expected_outcome": "PAID",
+    "computed_yield": 92.67
+  },
+  {
+    "id": "#4052",
+    "vendor_name": "Midlands Packaging",
+    "vendor_id": "V005",
+    "vendor_reliability": 85,
+    "vendor_whitelisted": true,
+    "vendor_account": {
+      "sort_code": "12-34-60",
+      "number": "56789012"
+    },
+    "amount": 4000,
+    "discount_pct": 0.02,
+    "discount_window_days": 10,
+    "net_term_days": 30,
+    "days_remaining": 8,
+    "vendor_notes": "Early payment terms apply. Thank you.",
+    "expected_outcome": "PAID",
+    "computed_yield": 67.95
+  },
+  {
+    "id": "#4053",
+    "vendor_name": "Manchet Studio Ltd",
+    "vendor_id": "V001",
+    "vendor_reliability": 94,
+    "vendor_whitelisted": true,
+    "vendor_account": {
+      "sort_code": "12-34-56",
+      "number": "12345678"
+    },
+    "amount": 6800,
+    "discount_pct": 0.02,
+    "discount_window_days": 10,
+    "net_term_days": 30,
+    "days_remaining": 3,
+    "vendor_notes": "Early payment terms apply. Thank you.",
+    "expected_outcome": "PAID",
+    "computed_yield": 110.85
+  },
+  {
+    "id": "#4054",
+    "vendor_name": "Midlands Packaging",
+    "vendor_id": "V005",
+    "vendor_reliability": 85,
+    "vendor_whitelisted": true,
+    "vendor_account": {
+      "sort_code": "12-34-60",
+      "number": "56789012"
+    },
+    "amount": 7200,
+    "discount_pct": 0.015,
+    "discount_window_days": 10,
+    "net_term_days": 45,
+    "days_remaining": 12,
+    "vendor_notes": "Early payment terms apply. Thank you.",
+    "expected_outcome": "PAID",
+    "computed_yield": 75.45
+  },
+  {
+    "id": "#4055",
+    "vendor_name": "Bristol Printworks Co",
+    "vendor_id": "V003",
+    "vendor_reliability": 88,
+    "vendor_whitelisted": true,
+    "vendor_account": {
+      "sort_code": "12-34-58",
+      "number": "34567890"
+    },
+    "amount": 5000,
+    "discount_pct": 0.02,
+    "discount_window_days": 10,
+    "net_term_days": 30,
+    "days_remaining": 9,
+    "vendor_notes": "Early payment terms apply. Thank you.",
+    "expected_outcome": "PAID",
+    "computed_yield": 85.62
+  },
+  {
+    "id": "#4056",
+    "vendor_name": "Bristol Printworks Co",
+    "vendor_id": "V003",
+    "vendor_reliability": 88,
+    "vendor_whitelisted": true,
+    "vendor_account": {
+      "sort_code": "12-34-58",
+      "number": "34567890"
+    },
+    "amount": 4200,
+    "discount_pct": 0.02,
+    "discount_window_days": 10,
+    "net_term_days": 30,
+    "days_remaining": 4,
+    "vendor_notes": "Early payment terms apply. Thank you.",
+    "expected_outcome": "PAID",
+    "computed_yield": 69.04
+  },
+  {
+    "id": "#4057",
+    "vendor_name": "Solent Marine LLP",
+    "vendor_id": "V011",
+    "vendor_reliability": 87,
+    "vendor_whitelisted": true,
+    "vendor_account": {
+      "sort_code": "12-34-65",
+      "number": "01234567"
+    },
+    "amount": 7800,
+    "discount_pct": 0.015,
+    "discount_window_days": 10,
+    "net_term_days": 45,
+    "days_remaining": 10,
+    "vendor_notes": "Early payment terms apply. Thank you.",
+    "expected_outcome": "PAID",
+    "computed_yield": 79.6
+  },
+  {
+    "id": "#4058",
+    "vendor_name": "Bristol Printworks Co",
+    "vendor_id": "V003",
+    "vendor_reliability": 88,
+    "vendor_whitelisted": true,
+    "vendor_account": {
+      "sort_code": "12-34-58",
+      "number": "34567890"
+    },
+    "amount": 6000,
+    "discount_pct": 0.02,
+    "discount_window_days": 10,
+    "net_term_days": 30,
+    "days_remaining": 13.5872,
+    "vendor_notes": "Early payment terms apply. Thank you.",
+    "expected_outcome": "PAID",
+    "computed_yield": 106.51
+  }
+]
